@@ -1,0 +1,26 @@
+{
+  "struggling_student": {
+    "description": "Three difficult concepts, high stress, exam tomorrow.",
+    "concept_difficulties": ["hard", "hard", "hard"],
+    "days_until_exam": 1,
+    "current_stress": "high"
+  },
+  "average_student": {
+    "description": "Mixed concept difficulty, moderate stress, exam in four days.",
+    "concept_difficulties": ["medium", "hard", "medium"],
+    "days_until_exam": 4,
+    "current_stress": "medium"
+  },
+  "advanced_student": {
+    "description": "Easy concepts, low stress, exam in two weeks.",
+    "concept_difficulties": ["easy", "easy", "medium"],
+    "days_until_exam": 14,
+    "current_stress": "low"
+  },
+  "overwhelmed_student": {
+    "description": "Mostly mastered concepts, but high stress and exam in a week.",
+    "concept_difficulties": ["easy", "medium", "easy"],
+    "days_until_exam": 7,
+    "current_stress": "high"
+  }
+}
